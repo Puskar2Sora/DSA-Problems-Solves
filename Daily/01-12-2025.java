@@ -1,6 +1,7 @@
 class Solution {
       static class sora
       {
+            
         sora[] bit = new sora[2];
         int count = 0; 
       }
