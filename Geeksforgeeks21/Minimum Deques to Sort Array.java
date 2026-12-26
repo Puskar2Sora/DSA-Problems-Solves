@@ -14,17 +14,14 @@ class Solution {
         for (int i = 1; i < n; i++) {
             int prevPos = pairs[i - 1][1];
             int currPos = pairs[i][1];
-
             if (currPos < prevPos) {
                 if (!goingDown) {
                     deques++;
                     goingDown = true;
                 }
-            } else {
+            } else
                 goingDown = false;
-            }
         }
-
         return deques;
     }
 }
