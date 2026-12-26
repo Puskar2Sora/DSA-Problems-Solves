@@ -11,7 +11,6 @@ class Solution {
         Arrays.sort(pairs, Comparator.comparingInt(a -> a[0]));
         int deques = 1;
         boolean goingDown = true;
-
         for (int i = 1; i < n; i++) {
             int prevPos = pairs[i - 1][1];
             int currPos = pairs[i][1];
